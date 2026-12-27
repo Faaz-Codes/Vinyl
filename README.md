@@ -16,12 +16,3 @@ Entries and preferences are saved in the browser's `localStorage` on the device 
 - `README.md` — project and usage notes.
 - `.gitignore` — common local/editor files excluded from Git.
 
-## Git
-
-This folder is initialized as a Git repository. To publish it, create an empty repository on your Git hosting service, then add its remote and push the current branch. For example:
-
-```sh
-git remote add origin <repository-url>
-git push -u origin HEAD
-```
-
